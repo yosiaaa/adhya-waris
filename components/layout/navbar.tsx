@@ -19,7 +19,7 @@ export default function Navbar() {
       : pathname === href || pathname.startsWith(`${href}/`);
   return (
     <header className="bg-slate-50">
-      <Container className="justify-between">
+      <div className="flex px-20 py-6 justify-between">
         <Link href="/">
           <span className="sr-only">Company Logo</span>
           <Image
@@ -55,7 +55,7 @@ export default function Navbar() {
           <Divider />
           <LanguageSwitcher />
         </div>
-      </Container>
+      </div>
     </header>
   );
 }
