@@ -1,16 +1,15 @@
 "use client";
 
 import Link from "next/link";
-import Container from "./container";
 import Image from "next/image";
 import { nav } from "@/config/nav";
 
 import { usePathname } from "next/navigation";
 import { cn } from "cn";
 import { Sun } from "lucide-react";
-import Divider from "./divider";
-import LanguageSwitcher from "./language-switcher";
-
+import Container from "./container";
+import Divider from "../divider";
+import LanguageSwitcher from "../language-switcher";
 export default function Navbar() {
   const pathname = usePathname();
 
