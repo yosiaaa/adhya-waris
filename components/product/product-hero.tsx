@@ -8,7 +8,7 @@ export default function ProductHero() {
 
       <Container className="relative flex-col">
         <div className="flex min-h-60 max-w-xl flex-col justify-center gap-3 py-12">
-          <h1 className="text-2xl font-semibold leading-8 text-blue-950 md:text-3xl md:leading-9">
+          <h1 className="text-2xl font-semibold leading-8 text-blue-900 md:text-3xl md:leading-9">
             Instrumen Laboratorium Presisi Tinggi{" "}
             <br className="hidden md:block" />
             Berstandar TKDN dan e-Katalog Resmi
