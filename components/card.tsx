@@ -48,7 +48,9 @@ export default function Card({
         <h3 className="text-base font-semibold leading-6 text-slate-900 group-hover:text-blue-700">
           {productTitle}
         </h3>
-        <p className="text-sm leading-5 text-slate-600">{productDesc}</p>
+        <p className="line-clamp-2 text-sm leading-5 text-slate-600">
+          {productDesc}
+        </p>
         <Link
           href={href}
           className="flex items-center gap-1.5 text-sm font-medium text-slate-600 group-hover:text-blue-700"
